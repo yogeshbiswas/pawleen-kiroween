@@ -579,7 +579,8 @@ def test_render_yaml_parses_and_is_safe():
     service = _render_service()
     assert service["healthCheckPath"] == "/health"
     assert service["numInstances"] == 1
-    assert service["plan"] == "free"
+    # Starter during judging so the service does not sleep; back to "free" after Jan 29, 2027.
+    assert service["plan"] == "starter"
     env = {item["key"]: item for item in service["envVars"]}
     # Secrets must be asked for in the dashboard, never stored in the file.
     for name in ("OPENAI_API_KEY", "JUDGE_PASS"):

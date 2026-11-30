@@ -4,8 +4,9 @@ services:
   - type: web
     name: pawleen
     runtime: python
-    # Free for now. Switch to Starter by hand before judging (free services sleep when idle).
-    plan: free
+    # Starter keeps the service awake during judging (free services sleep when idle).
+    # Switch back to free after judging ends on Jan 29, 2027.
+    plan: starter
     # One instance only: the daily counters are kept in memory.
     numInstances: 1
     buildCommand: pip install -r requirements.txt

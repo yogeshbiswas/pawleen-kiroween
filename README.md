@@ -184,4 +184,4 @@ The repo has a `render.yaml` blueprint, so Render can set most things up for you
 .\.venv\Scripts\python scripts/smoke_test.py https://pawleen.onrender.com
 ```
 
-The blueprint uses the `free` plan for now. A free service sleeps when idle and wakes up slowly, and a restart resets the counters. Switch the plan to Starter in the dashboard before judging.
+The blueprint uses the Starter plan, so the service does not sleep. After judging, switch it back to free.
