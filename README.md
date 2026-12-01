@@ -3,7 +3,7 @@
 A haunted photo booth that lets your pet try on Halloween costumes, virtually.
 
 - **Live demo:** https://pawleen.onrender.com
-- **Demo video:** (coming soon)
+- **Demo video:** https://youtu.be/QoxjikmhnYA
 
 ## Examples
 
